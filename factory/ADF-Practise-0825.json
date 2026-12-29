@@ -1,0 +1,16 @@
+{
+	"name": "ADF-Practise-0825",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "b9728309-f632-46f0-802e-8ad9559e1485",
+		"tenantId": "72c30f77-c7cb-4178-8a06-73a7fb14b31d"
+	}
+}

@@ -1,0 +1,33 @@
+{
+	"name": "sourceforselectedfiles",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "Destination",
+			"type": "LinkedServiceReference"
+		},
+		"parameters": {
+			"param_file_name": {
+				"type": "string"
+			}
+		},
+		"annotations": [],
+		"type": "DelimitedText",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileName": {
+					"value": "@dataset().param_file_name",
+					"type": "Expression"
+				},
+				"folderPath": "CSV_FILES",
+				"fileSystem": "destination"
+			},
+			"columnDelimiter": ",",
+			"escapeChar": "\\",
+			"firstRowAsHeader": true,
+			"quoteChar": "\""
+		},
+		"schema": []
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}
